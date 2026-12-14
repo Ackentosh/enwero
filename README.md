@@ -1,20 +1,43 @@
-# Envero website V1
+# Envero, groepswebsite
 
-Static HTML, CSS and JavaScript. No build process or external dependencies.
+Statische website voor GitHub Pages. Geen bouwstap: de bestanden in deze map zijn de site.
 
-## Test locally
-Open `index.html` in a browser, or run `python -m http.server 8000` from this folder.
+## Inhoud
 
-## GitHub
-Upload the contents of this folder (including `assets/` and `.nojekyll`) to the root of your repository. For a test with GitHub Pages: Settings → Pages → Deploy from a branch → main → / (root) → Save. Availability depends on repository visibility and GitHub plan. Public Pages sites are publicly accessible; noindex is not a security measure. GitHub Pages has limitations on using the service as commercial hosting; use a suitable production host for the final corporate website.
+| Bestand of map | Wat het is |
+|---|---|
+| `index.html` | Home |
+| `bedrijven.html` | Bedrijven, routes naar de groep en fit check |
+| `over-ons.html` | Team, herkomst, missie, visie en principes |
+| `contact.html` | Contact en vragen |
+| `404.html` | Pagina voor niet-bestaande adressen |
+| `css/site.css` | Alle opmaak |
+| `js/site.js` | Tabs, fit check en uitklappers |
+| `fonts/` | Newsreader en Schibsted Grotesk (SIL Open Font License, licenties in de map) |
+| `img/` | Teamfoto's en twee sfeerbeelden (WebP) |
+| `.nojekyll` | Laat GitHub de bestanden ongewijzigd uitserveren |
 
-## Before launch
-- Confirm visual identity and wordmark. Current colours, typography and payoff are design proposals.
-- Confirm the active public portfolio and correct brand URLs; PeopleQ is intentionally omitted pending confirmation.
-- Confirm leadership names, titles, bios and approved portraits. No fictional people or metrics are used.
-- Validate copy, especially Buzzo's developing proposition and governance wording.
-- Add verified contact information and a genuine form endpoint. The current form only creates a local draft.
-- Approve photos for publication. The three photos were supplied in the project conversation.
-- Confirm corporate facts and legal name; add privacy statement, production domain, SEO canonical tags and sitemap, remove preview banner and noindex only when ready.
+## Publiceren op GitHub Pages
 
-All internal links use relative paths for GitHub project Pages.
+1. Maak een repository aan en zet de inhoud van deze map in de hoofdmap van de repository (dus `index.html` bovenaan, niet in een submap).
+2. Ga in de repository naar Settings, dan Pages.
+3. Kies bij Source voor "Deploy from a branch", selecteer de branch `main` en de map `/ (root)` en sla op.
+4. Na enkele minuten staat de site op het adres dat GitHub op die pagina toont.
+
+Voor een eigen domein vul je op dezelfde pagina het domein in bij Custom domain en stel je de DNS in zoals GitHub daar aangeeft. GitHub maakt dan zelf een bestand `CNAME` aan in de repository.
+
+Alle verwijzingen in de site zijn relatief. De site werkt daardoor zowel op `gebruikersnaam.github.io/repository/` als op een eigen domein.
+
+## Voor livegang
+
+- **Zoekmachines:** elke pagina bevat nu `<meta name="robots" content="noindex">`, omdat dit een conceptversie is. Verwijder die regel uit de vier pagina's zodra de site af is.
+- **Open plekken in de tekst** (zichtbaar gemarkeerd op de site):
+  - aanbod en doelgroep nog invullen
+  - bezoekadres nog invullen
+  - e-mailadres nog invullen
+- **Sitemap:** nog niet toegevoegd, omdat het domein niet vaststaat. Voeg `sitemap.xml` toe en verwijs ernaar in `robots.txt` zodra het domein bekend is.
+- **Buzzo:** het label "AI-softwarefabriek" wijkt af van wat op buzzo.nl staat.
+
+## Lokaal bekijken
+
+Open `index.html` in een browser. Er is geen server nodig.
