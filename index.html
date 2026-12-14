@@ -4,9 +4,176 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Enwero</title>
+  <meta name="description" content="Enwero – testwebsite op GitHub Pages.">
+  <style>
+    :root {
+      --bg: #f7f5f0;
+      --ink: #1d2a26;
+      --muted: #5c6b66;
+      --accent: #2f7d5b;
+      --accent-dark: #22604a;
+      --card: #ffffff;
+      --line: #e3ded4;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navigatie */
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(247, 245, 240, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
+    .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: -0.02em; text-decoration: none; }
+    .logo span { color: var(--accent); }
+    nav ul { display: flex; gap: 28px; list-style: none; }
+    nav ul a { text-decoration: none; color: var(--muted); font-weight: 500; }
+    nav ul a:hover { color: var(--ink); }
+
+    /* Hero */
+    .hero { padding: 110px 0 90px; }
+    .tag {
+      display: inline-block; font-size: 0.85rem; font-weight: 600;
+      color: var(--accent); background: #e2efe8;
+      padding: 6px 14px; border-radius: 999px; margin-bottom: 22px;
+    }
+    .hero h1 {
+      font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.08;
+      letter-spacing: -0.03em; max-width: 14ch; margin-bottom: 22px;
+    }
+    .hero p { font-size: 1.2rem; color: var(--muted); max-width: 52ch; margin-bottom: 36px; }
+    .buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 14px 26px; border-radius: 10px;
+      font-weight: 600; text-decoration: none; transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-2px); }
+    .btn-ghost { border: 1.5px solid var(--line); background: var(--card); }
+    .btn-ghost:hover { border-color: var(--ink); }
+
+    /* Secties */
+    section { padding: 80px 0; }
+    .section-title { font-size: 2rem; letter-spacing: -0.02em; margin-bottom: 12px; }
+    .section-intro { color: var(--muted); max-width: 56ch; margin-bottom: 44px; }
+
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
+    .card {
+      background: var(--card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 30px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(29, 42, 38, 0.08); }
+    .icon {
+      width: 46px; height: 46px; border-radius: 12px;
+      background: #e2efe8; color: var(--accent);
+      display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 18px;
+    }
+    .card h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .card p { color: var(--muted); }
+
+    .about { background: var(--ink); color: #eef3f0; border-radius: 24px; padding: 64px; }
+    .about .section-intro { color: #b8c7c0; margin-bottom: 0; }
+
+    /* Contact */
+    .contact { text-align: center; }
+    .contact .section-intro { margin: 0 auto 32px; }
+
+    footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 0.9rem; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+
+    @media (max-width: 640px) {
+      nav ul { display: none; }
+      .hero { padding: 70px 0 60px; }
+      .about { padding: 40px 28px; }
+    }
+  </style>
 </head>
 <body>
-  <h1>Welkom bij Enwero</h1>
-  <p>Mijn website staat online!</p>
+
+  <header>
+    <nav class="wrap">
+      <a href="#" class="logo">enwero<span>.</span></a>
+      <ul>
+        <li><a href="#diensten">Diensten</a></li>
+        <li><a href="#over">Over ons</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero wrap">
+      <span class="tag">Testversie van de website</span>
+      <h1>Welkom bij Enwero</h1>
+      <p>Dit is een eerste versie van onze website, gehost op GitHub Pages. Hier komt straks een korte, krachtige omschrijving van wat we doen.</p>
+      <div class="buttons">
+        <a href="#diensten" class="btn btn-primary">Bekijk wat we doen</a>
+        <a href="#contact" class="btn btn-ghost">Neem contact op</a>
+      </div>
+    </div>
+
+    <section id="diensten">
+      <div class="wrap">
+        <h2 class="section-title">Wat we doen</h2>
+        <p class="section-intro">Drie voorbeeldblokken. Vervang de titels en teksten door je eigen diensten of producten.</p>
+        <div class="cards">
+          <div class="card">
+            <div class="icon">✦</div>
+            <h3>Dienst één</h3>
+            <p>Een korte omschrijving van je eerste dienst en waarom die waardevol is.</p>
+          </div>
+          <div class="card">
+            <div class="icon">◆</div>
+            <h3>Dienst twee</h3>
+            <p>Leg in één of twee zinnen uit wat klanten hier van je kunnen verwachten.</p>
+          </div>
+          <div class="card">
+            <div class="icon">●</div>
+            <h3>Dienst drie</h3>
+            <p>Nog een onderdeel van je aanbod, kort en duidelijk beschreven.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="over">
+      <div class="wrap">
+        <div class="about">
+          <h2 class="section-title">Over Enwero</h2>
+          <p class="section-intro">Hier vertel je wie je bent, waar je voor staat en wat je anders maakt. Een paar zinnen is genoeg om bezoekers een goed beeld te geven.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <h2 class="section-title">Contact</h2>
+        <p class="section-intro">Vragen of interesse? We horen graag van je.</p>
+        <a href="mailto:info@voorbeeld.nl" class="btn btn-primary">Stuur een e-mail</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="jaar"></span> Enwero</span>
+      <span>Gehost op GitHub Pages</span>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('jaar').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
