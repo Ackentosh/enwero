@@ -1,179 +1,292 @@
-<!DOCTYPE html>
-<html lang="nl">
+<!doctype html>
+<html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Enwero</title>
-  <meta name="description" content="Enwero – testwebsite op GitHub Pages.">
-  <style>
-    :root {
-      --bg: #f7f5f0;
-      --ink: #1d2a26;
-      --muted: #5c6b66;
-      --accent: #2f7d5b;
-      --accent-dark: #22604a;
-      --card: #ffffff;
-      --line: #e3ded4;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-    }
-    a { color: inherit; }
-    .wrap { max-width: 1080px; margin: 0 auto; padding: 0 24px; }
-
-    /* Navigatie */
-    header {
-      position: sticky; top: 0; z-index: 10;
-      background: rgba(247, 245, 240, 0.92);
-      backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--line);
-    }
-    nav { display: flex; align-items: center; justify-content: space-between; height: 68px; }
-    .logo { font-weight: 800; font-size: 1.4rem; letter-spacing: -0.02em; text-decoration: none; }
-    .logo span { color: var(--accent); }
-    nav ul { display: flex; gap: 28px; list-style: none; }
-    nav ul a { text-decoration: none; color: var(--muted); font-weight: 500; }
-    nav ul a:hover { color: var(--ink); }
-
-    /* Hero */
-    .hero { padding: 110px 0 90px; }
-    .tag {
-      display: inline-block; font-size: 0.85rem; font-weight: 600;
-      color: var(--accent); background: #e2efe8;
-      padding: 6px 14px; border-radius: 999px; margin-bottom: 22px;
-    }
-    .hero h1 {
-      font-size: clamp(2.4rem, 6vw, 4.2rem); line-height: 1.08;
-      letter-spacing: -0.03em; max-width: 14ch; margin-bottom: 22px;
-    }
-    .hero p { font-size: 1.2rem; color: var(--muted); max-width: 52ch; margin-bottom: 36px; }
-    .buttons { display: flex; gap: 14px; flex-wrap: wrap; }
-    .btn {
-      display: inline-block; padding: 14px 26px; border-radius: 10px;
-      font-weight: 600; text-decoration: none; transition: background 0.2s, transform 0.2s;
-    }
-    .btn-primary { background: var(--accent); color: #fff; }
-    .btn-primary:hover { background: var(--accent-dark); transform: translateY(-2px); }
-    .btn-ghost { border: 1.5px solid var(--line); background: var(--card); }
-    .btn-ghost:hover { border-color: var(--ink); }
-
-    /* Secties */
-    section { padding: 80px 0; }
-    .section-title { font-size: 2rem; letter-spacing: -0.02em; margin-bottom: 12px; }
-    .section-intro { color: var(--muted); max-width: 56ch; margin-bottom: 44px; }
-
-    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 22px; }
-    .card {
-      background: var(--card); border: 1px solid var(--line);
-      border-radius: 16px; padding: 30px;
-      transition: transform 0.2s, box-shadow 0.2s;
-    }
-    .card:hover { transform: translateY(-4px); box-shadow: 0 12px 30px rgba(29, 42, 38, 0.08); }
-    .icon {
-      width: 46px; height: 46px; border-radius: 12px;
-      background: #e2efe8; color: var(--accent);
-      display: grid; place-items: center; font-size: 1.4rem; margin-bottom: 18px;
-    }
-    .card h3 { font-size: 1.2rem; margin-bottom: 8px; }
-    .card p { color: var(--muted); }
-
-    .about { background: var(--ink); color: #eef3f0; border-radius: 24px; padding: 64px; }
-    .about .section-intro { color: #b8c7c0; margin-bottom: 0; }
-
-    /* Contact */
-    .contact { text-align: center; }
-    .contact .section-intro { margin: 0 auto 32px; }
-
-    footer { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: 0.9rem; }
-    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
-
-    @media (max-width: 640px) {
-      nav ul { display: none; }
-      .hero { padding: 70px 0 60px; }
-      .about { padding: 40px 28px; }
-    }
-  </style>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="description"
+        content="Envero develops and connects specialist technology businesses that improve the way organisations work.">
+    <meta name="theme-color" content="#132b28">
+    <title>Room to build. Freedom to grow. | Envero</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/style.css">
+    <script src="assets/site.js" defer></script>
 </head>
-<body>
 
-  <header>
-    <nav class="wrap">
-      <a href="#" class="logo">enwero<span>.</span></a>
-      <ul>
-        <li><a href="#diensten">Diensten</a></li>
-        <li><a href="#over">Over ons</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <main>
-    <div class="hero wrap">
-      <span class="tag">Testversie van de website</span>
-      <h1>Welkom bij Enwero</h1>
-      <p>Dit is een eerste versie van onze website, gehost op GitHub Pages. Hier komt straks een korte, krachtige omschrijving van wat we doen.</p>
-      <div class="buttons">
-        <a href="#diensten" class="btn btn-primary">Bekijk wat we doen</a>
-        <a href="#contact" class="btn btn-ghost">Neem contact op</a>
-      </div>
-    </div>
-
-    <section id="diensten">
-      <div class="wrap">
-        <h2 class="section-title">Wat we doen</h2>
-        <p class="section-intro">Drie voorbeeldblokken. Vervang de titels en teksten door je eigen diensten of producten.</p>
-        <div class="cards">
-          <div class="card">
-            <div class="icon">✦</div>
-            <h3>Dienst één</h3>
-            <p>Een korte omschrijving van je eerste dienst en waarom die waardevol is.</p>
-          </div>
-          <div class="card">
-            <div class="icon">◆</div>
-            <h3>Dienst twee</h3>
-            <p>Leg in één of twee zinnen uit wat klanten hier van je kunnen verwachten.</p>
-          </div>
-          <div class="card">
-            <div class="icon">●</div>
-            <h3>Dienst drie</h3>
-            <p>Nog een onderdeel van je aanbod, kort en duidelijk beschreven.</p>
-          </div>
+<body><a class="skip" href="#main">Skip to content</a>
+    <div class="preview-notice">Website concept · December 2026 · Not for public launch</div>
+    <header class="top">
+        <div class="wrap top-inner"><a href="index.html" class="wordmark"
+                aria-label="Envero home">envero<i>.</i></a><button type="button" class="menu-toggle"
+                aria-expanded="false" aria-controls="main-nav">Menu +</button>
+            <nav class="nav" id="main-nav" aria-label="Main navigation"><a href="about.html">About</a><a
+                    href="companies.html">Companies</a><a href="philosophy.html">Our philosophy</a><a
+                    href="people.html">People</a><a href="join.html">Join us</a><a class="button "
+                    href="contact.html">Let's talk<span class="arrow" aria-hidden="true">↗</span></a></nav>
         </div>
-      </div>
-    </section>
-
-    <section id="over">
-      <div class="wrap">
-        <div class="about">
-          <h2 class="section-title">Over Enwero</h2>
-          <p class="section-intro">Hier vertel je wie je bent, waar je voor staat en wat je anders maakt. Een paar zinnen is genoeg om bezoekers een goed beeld te geven.</p>
+    </header>
+    <main id="main">
+        <section class="hero">
+            <div class="wrap">
+                <div class="eyebrow">Entrepreneurial technology group</div>
+                <div class="hero-top">
+                    <h1>Room to build.<br><em>Freedom to grow.</em></h1>
+                    <div class="hero-copy">
+                        <p>We develop and connect specialist technology businesses that improve the way organisations
+                            work. Different companies, a shared ambition.</p><a class="button light"
+                            href="about.html">Discover Envero<span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+                <div class="hero-image"><img class="" src="assets/office-wide.webp"
+                        alt="A contemporary workplace with shared and individual working areas" width="1800"
+                        height="1200" loading="lazy"><span class="image-label">Space for new possibilities</span></div>
+                <div class="hero-foot"><span>Independent businesses · Shared ambition</span><span>Scroll to discover
+                        ↓</span></div>
+            </div>
+        </section>
+        <section class="section ">
+            <div class="wrap">
+                <div class="split wide-left">
+                    <div>
+                        <div class="eyebrow">01 / Who we are</div>
+                        <h2>Growth should make a business stronger. Not simply bigger.</h2>
+                    </div>
+                    <div class="stack">
+                        <p class="lead">Envero is a group of specialist technology businesses built around
+                            entrepreneurship.</p>
+                        <p class="bodycopy">We believe companies can go further when they have access to expertise,
+                            people, technology and resources beyond their own walls. Without having to give up the
+                            qualities that made them valuable in the first place.</p><a class="text-link"
+                            href="philosophy.html">Our philosophy<span class="arrow" aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section stone">
+            <div class="wrap">
+                <div class="section-header">
+                    <div>
+                        <div class="eyebrow">02 / Our companies</div>
+                        <h2>Different businesses.<br>Shared ambition.</h2>
+                    </div>
+                    <p>Specialists in the technology and processes organisations depend on every day.</p>
+                </div>
+                <div class="company-grid"><a class="company" href="companies.html#irixs">
+                        <div>
+                            <div class="name">Irixs</div><span class="category">ERP, consultancy & data</span>
+                        </div>
+                        <div class="bottom">
+                            <p class="desc">Helping organisations improve their business processes through ERP
+                                expertise, integration, analytics and consultancy.</p><span class="arrow"
+                                aria-hidden="true">↗</span>
+                        </div>
+                    </a><a class="company" href="companies.html#fhris">
+                        <div>
+                            <div class="name">Fhris</div><span class="category">HR & payroll</span>
+                        </div>
+                        <div class="bottom">
+                            <p class="desc">Software and specialist services supporting reliable HR and payroll
+                                operations.</p><span class="arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </a><a class="company" href="companies.html#fikss">
+                        <div>
+                            <div class="name">Fikss</div><span class="category">Healthcare operations</span>
+                        </div>
+                        <div class="bottom">
+                            <p class="desc">Helping healthcare organisations improve the way their operations are
+                                organised.</p><span class="arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </a><a class="company" href="companies.html#gridflow">
+                        <div>
+                            <div class="name">GRIDflow</div><span class="category">Trade & logistics</span>
+                        </div>
+                        <div class="bottom">
+                            <p class="desc">Software and integrations for the operational processes of trade, retail and
+                                distribution.</p><span class="arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </a><a class="company" href="companies.html#syncbee">
+                        <div>
+                            <div class="name">SyncBee</div><span class="category">Identity & access</span>
+                        </div>
+                        <div class="bottom">
+                            <p class="desc">Technology to manage digital identities and access throughout the employee
+                                lifecycle.</p><span class="arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </a><a class="company" href="companies.html#buzzo">
+                        <div>
+                            <div class="name">Buzzo</div><span class="category">Software development</span>
+                        </div>
+                        <div class="bottom">
+                            <p class="desc">Developing technology infrastructure to help specialist businesses turn
+                                domain knowledge into software.</p><span class="arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </a><a class="company" href="companies.html#naaf">
+                        <div>
+                            <div class="name">Naaf</div><span class="category">Odoo & ERP</span>
+                        </div>
+                        <div class="bottom">
+                            <p class="desc">Developing a specialist position in the Odoo ecosystem to improve business
+                                operations.</p><span class="arrow" aria-hidden="true">↗</span>
+                        </div>
+                    </a><a class="company end" href="companies.html">
+                        <div>
+                            <div class="name">Different by design.</div><span class="category">Our companies</span>
+                        </div>
+                        <div class="bottom">
+                            <p class="desc">Explore the expertise across Envero.</p><span class="arrow"
+                                aria-hidden="true">↗</span>
+                        </div>
+                    </a></div>
+            </div>
+        </section>
+        <section class="section dark">
+            <div class="wrap">
+                <div class="split">
+                    <div>
+                        <div class="eyebrow">03 / How we work</div>
+                        <h2>Independent by nature.<br>Connected by choice.</h2>
+                        <p class="lead" style="margin-top:25px">We believe scale should create more room for
+                            entrepreneurship, not less.</p>
+                        <div style="margin-top:28px"><a class="text-link" href="philosophy.html">Explore our way of
+                                working<span class="arrow" aria-hidden="true">↗</span></a></div>
+                    </div>
+                    <div class="principle-list">
+                        <article class="principle "><span class="num">01</span>
+                            <div>
+                                <h3>Entrepreneurial freedom</h3>
+                                <p>The people closest to a market should have room to shape their business, its identity
+                                    and its direction.</p>
+                            </div>
+                        </article>
+                        <article class="principle "><span class="num">02</span>
+                            <div>
+                                <h3>Specialist expertise</h3>
+                                <p>Depth matters. Our companies focus on the processes, technologies and industries they
+                                    understand best.</p>
+                            </div>
+                        </article>
+                        <article class="principle "><span class="num">03</span>
+                            <div>
+                                <h3>Collective strength</h3>
+                                <p>We share knowledge, infrastructure and capabilities where they create real value, not
+                                    simply because we can.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section ">
+            <div class="wrap">
+                <div class="split">
+                    <div><img class="editorial-photo" src="assets/office-lounge.webp"
+                            alt="Natural light and a shared meeting area in an office" width="1800" height="1200"
+                            loading="lazy"></div>
+                    <div class="stack">
+                        <div class="eyebrow">04 / Our story</div>
+                        <h2>Every business has its own next chapter.</h2>
+                        <p class="lead">Envero grew out of the experience of building specialist technology businesses.
+                        </p>
+                        <p class="bodycopy">As expertise widened, a single brand was no longer the right home for every
+                            business. Envero makes space for different companies, markets and ambitions within one
+                            group.</p><a class="text-link" href="about.html#story">Where we come from<span class="arrow"
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section stone">
+            <div class="wrap">
+                <div class="section-header">
+                    <div>
+                        <div class="eyebrow">05 / Building together</div>
+                        <h2>More room to do<br>what you do best.</h2>
+                    </div>
+                    <p>Our role is to create the conditions in which companies can develop.</p>
+                </div>
+                <div class="split">
+                    <div class="shape" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+                    <div class="principle-list">
+                        <article class="principle lightrow"><span class="num">01</span>
+                            <div>
+                                <h3>Market development</h3>
+                                <p>Sharper positioning, commercial expertise and access to new opportunities.</p>
+                            </div>
+                        </article>
+                        <article class="principle lightrow"><span class="num">02</span>
+                            <div>
+                                <h3>Technology & IP</h3>
+                                <p>Sharing technical know-how and exploring ways to turn specialist knowledge into
+                                    reusable solutions.</p>
+                            </div>
+                        </article>
+                        <article class="principle lightrow"><span class="num">03</span>
+                            <div>
+                                <h3>People & organisation</h3>
+                                <p>Developing leadership, attracting talent and learning across businesses.</p>
+                            </div>
+                        </article>
+                        <article class="principle lightrow"><span class="num">04</span>
+                            <div>
+                                <h3>Capital & scale</h3>
+                                <p>Financial discipline, investment and support for the next stage of a company’s
+                                    development.</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section ">
+            <div class="wrap">
+                <div class="split wide-left">
+                    <div>
+                        <div class="eyebrow">06 / Our people</div>
+                        <h2>Expertise starts with people.</h2>
+                    </div>
+                    <div class="stack">
+                        <p class="lead">Technology changes. The value of people who understand a business, its customers
+                            and its challenges remains.</p>
+                        <p class="bodycopy">Our ambition is to create a place where specialists and entrepreneurs can
+                            develop, learn from one another and keep their own perspective.</p><a class="text-link"
+                            href="people.html">Meet our philosophy on people<span class="arrow"
+                                aria-hidden="true">↗</span></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="section cta compact">
+            <div class="wrap">
+                <h2>What could we build together?</h2>
+                <div>
+                    <p>A first conversation does not need to start with a transaction. It can start with an idea.</p><a
+                        class="button " href="contact.html">Start a conversation<span class="arrow"
+                            aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap">
+            <div class="footer-grid">
+                <div><a href="index.html" class="wordmark">envero<i>.</i></a>
+                    <p>Entrepreneurial technology group.<br>Room to build. Freedom to grow.</p>
+                </div>
+                <nav aria-label="Explore">
+                    <div class="smallcaps">Explore</div><a href="about.html">About</a><a
+                        href="companies.html">Companies</a><a href="philosophy.html">Our philosophy</a><a
+                        href="people.html">People</a><a href="join.html">Join us</a>
+                </nav>
+                <nav aria-label="More">
+                    <div class="smallcaps">Connect</div><a href="contact.html">Contact</a><a href="join.html">For
+                        entrepreneurs</a><a href="privacy.html">Privacy &amp; preview</a>
+                </nav>
+            </div>
+            <div class="foot-bottom"><span>© 2026 Envero · Website concept</span><span>Independent businesses. Shared
+                    ambition.</span></div>
         </div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <div class="wrap">
-        <h2 class="section-title">Contact</h2>
-        <p class="section-intro">Vragen of interesse? We horen graag van je.</p>
-        <a href="mailto:info@voorbeeld.nl" class="btn btn-primary">Stuur een e-mail</a>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <div class="wrap">
-      <span>© <span id="jaar"></span> Enwero</span>
-      <span>Gehost op GitHub Pages</span>
-    </div>
-  </footer>
-
-  <script>
-    document.getElementById('jaar').textContent = new Date().getFullYear();
-  </script>
+    </footer>
 </body>
+
 </html>
