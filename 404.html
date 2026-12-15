@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="nl">
 <head>
 <meta charset="utf-8">
@@ -6,20 +6,23 @@
 <title>Pagina niet gevonden | Envero</title>
 <meta name="robots" content="noindex">
 <style>
-body{margin:0;min-height:100vh;display:grid;place-items:center;background:#F2F4EE;color:#14181B;font:400 1.0625rem/1.6 "Helvetica Neue",Arial,sans-serif}
-main{padding:2rem;max-width:34rem}
-p.mark{font:500 2.4rem/1 Georgia,"Times New Roman",serif;letter-spacing:-.03em;color:#8A1C3F;margin:0 0 2rem}
-h1{font:400 clamp(2rem,6vw,3.25rem)/1.06 Georgia,"Times New Roman",serif;letter-spacing:-.02em;margin:0 0 1rem}
-a{color:inherit;font-weight:600;text-underline-offset:.22em}
-ul{padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:.5rem 1.75rem;margin-top:1.5rem}
+body{margin:0;min-height:100vh;display:flex;align-items:center;background:#F7F3EC;color:#2A211B;font:18px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{padding:48px 24px;max-width:640px;margin:0 auto}
+.w{font-weight:700;font-size:44px;letter-spacing:-.02em;color:#2C2019}.w span{color:#B5862A}
+h1{font-size:32px;line-height:1.15;margin:32px 0 12px;color:#2C2019}
+a{color:#2C2019;font-weight:600}
 </style>
 </head>
 <body>
 <main>
-  <p class="mark">envero</p>
-  <h1>Deze pagina bestaat niet</h1>
-  <p>Het adres klopt niet of de pagina is verplaatst.</p>
-  <ul><li><a href="./">Home</a></li><li><a href="bedrijven.html">Bedrijven</a></li><li><a href="over-ons.html">Over ons</a></li><li><a href="contact.html">Contact</a></li></ul>
+<div class="w" aria-hidden="true">envero<span>.</span></div>
+<h1>Deze pagina bestaat niet.</h1>
+<p>Het adres klopt niet of de pagina is verplaatst.</p>
+<p><a id="terug" href="/">Naar de startpagina</a></p>
 </main>
+<script>
+/* Op <naam>.github.io/<repository>/ staat de startpagina een map dieper. */
+(function () { var d = location.pathname.split('/')[1]; if (/\.github\.io$/.test(location.hostname) && d) document.getElementById('terug').href = '/' + d + '/'; })();
+</script>
 </body>
 </html>
